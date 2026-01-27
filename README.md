@@ -24,7 +24,7 @@ The [Model Context Protocol](https://modelcontextprotocol.io/) is an open standa
 ### 1. Clone and Install
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/fellanH/klar-mcp.git
 cd klar-mcp
 npm install
 ```
@@ -65,9 +65,33 @@ claude mcp add klar-mcp node /absolute/path/to/klar-mcp/dist/index.js
 ```
 </details>
 
+<details>
+<summary><strong>Cursor</strong></summary>
+
+1. Open Cursor Settings (`Cmd+,` on macOS, `Ctrl+,` on Windows/Linux)
+2. Search for "MCP" or navigate to **Features > MCP Servers**
+3. Click **Add new MCP server**
+4. Enter:
+   - **Name**: `klar-mcp`
+   - **Type**: `command`
+   - **Command**: `node /absolute/path/to/klar-mcp/dist/index.js`
+
+Or edit `~/.cursor/mcp.json` directly:
+```json
+{
+  "mcpServers": {
+    "klar-mcp": {
+      "command": "node",
+      "args": ["/absolute/path/to/klar-mcp/dist/index.js"]
+    }
+  }
+}
+```
+</details>
+
 ### 4. Test
 
-Restart your Claude client. You should now be able to ask Claude to use your tools:
+Restart your client (Claude Desktop, Claude Code, or Cursor). You should now be able to ask the AI to use your tools:
 
 > "Use the hello_world tool to greet me"
 
@@ -232,4 +256,4 @@ npm test
 
 MIT
 
-Go forth and build! You have my full permission to tweak and share this project as you see fit. All I ask is that if you create something cool, you share it with me. I’m always excited to see what you create. 
+Go forth and build! You have my full permission to tweak, share, edit this project as you see fit. All I ask is that if you create something cool, you share it with me. I’m always excited to see what you create. 
