@@ -1,3 +1,5 @@
+
+
 # MCP Server Quickstart
 
 A minimal, well-documented Model Context Protocol (MCP) server template. Use this as a starting point to build your own MCP tools.
@@ -223,7 +225,7 @@ import { myTool } from "./my-tool.js";
 | `hello_world` | Simple greeting | Minimal tool structure |
 | `timestamp` | Get current time | Enum parameters |
 | `uuid` | Generate UUIDs | Optional params with defaults |
-| `base64` | Encode/decode | Required params, error handling |
+| `base64` | Encode/decode | Required params, two operations |
 | `hash` | Generate hashes | Multiple algorithms |
 | `json_format` | Format/validate JSON | Complex input validation |
 | `env_info` | Environment details | System interaction |
@@ -256,4 +258,4 @@ npm test
 
 MIT
 
-Go forth and build! You have my full permission to tweak, share, edit this project as you see fit. All I ask is that if you create something cool, you share it with me. I’m always excited to see what you create. 
+Go forth and build! You have my full permission to tweak, share, edit this project as you see fit. All I ask is that if you create something cool, you share it with me. I’m always excited to see what you create.
